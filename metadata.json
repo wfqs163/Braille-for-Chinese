@@ -1,0 +1,5 @@
+{
+  "name": "趣读盲文 (Fun Braille)",
+  "description": "一个充满童趣的汉字转盲文工具，支持现行盲文方案与双拼盲文方案对照学习。",
+  "requestFramePermissions": []
+}
